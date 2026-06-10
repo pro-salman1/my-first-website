@@ -1,3 +1,6 @@
 .heading{
-    color: aqua;
+    background-color: aquamarine;
+}
+.heading h3{
+    color: blueviolet;
 }
